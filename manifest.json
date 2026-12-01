@@ -1,0 +1,11 @@
+{
+  "slug": "nenergy-seo-maintenance",
+  "version": "1.0.15",
+  "package_url": "https://raw.githubusercontent.com/getvisible1/nenergy-seo-maintenance-updates/main/Nenergy_SEO_Maintenance_current.zip",
+  "sha256": "b20df422528aef3e43e35fdad76bdc2f65894f3f872425cb28886cfc3c8014c3",
+  "requires": "6.0",
+  "requires_php": "7.4",
+  "tested": "6.9",
+  "released_at": "2026-12-01T21:14:00+00:00",
+  "hmac_sha256": "472e3799577d72a40d71968a98dde6b7fa5ea080a38c2dfc1698188f0e9cbf9c"
+}
